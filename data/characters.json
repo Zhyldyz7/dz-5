@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Berlin",
+    "photo": "../images/berlin.jpg",
+    "age": 42
+  },
+  {
+    "name": "Palermo",
+    "photo": "../images/palermo.jpg",
+    "age": 40
+  },
+  {
+    "name": "Professor",
+    "photo": "../images/professor.jpg",
+    "age": 38
+  },
+  {
+    "name": "Denver",
+    "photo": "../images/denver.jpg",
+    "age": 25
+  }
+]
